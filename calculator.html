@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculator | College Budget Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>College Budget Guide</h1>
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a> <a href="budget.html">Budgeting</a> <a href="saving.html">Saving</a> <a href="food.html">Food</a> <a href="resources.html">Resources</a> <a href="calculator.html" aria-current="page">Calculator</a>
+</nav>
+</header>
+<main>
+<h2>Monthly budget calculator</h2>
+<p>Enter monthly amounts in dollars, using up to two decimal places. Enter 0 for a category with no spending. Necessary expenses include items such as rent, groceries, and transportation. Other spending includes optional purchases. Amounts must be between 0 and 999,999,999.99.</p>
+<form id="budgetForm">
+<label for="income">Income ($)</label>
+<input id="income" type="number" min="0" max="999999999.99" step="0.01" required>
+<label for="needs">Necessary expenses ($)</label>
+<input id="needs" type="number" min="0" max="999999999.99" step="0.01" required>
+<label for="wants">Other spending ($)</label>
+<input id="wants" type="number" min="0" max="999999999.99" step="0.01" required>
+<button type="submit">Calculate</button>
+</form>
+<p id="result" aria-live="polite">Your result will appear here.</p>
+</main>
+<footer>Zion Ali | Final Project</footer>
+<script src="script.js">
+</script>
+</body>
+</html>
